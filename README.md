@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi everyone!
+I'm a college student that's majoring in Biology! Though, I do have an interest in game development right now.
 
 <!--
 **wormsiccles/wormsiccles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
